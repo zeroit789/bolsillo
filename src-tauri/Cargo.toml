@@ -48,7 +48,7 @@ serde_json = "1"
 argon2 = { version = "=0.6.0", default-features = false, features = ["alloc"] }
 aes-gcm = { version = "=0.11.1", default-features = false, features = ["aes", "alloc"] }
 zeroize = "=1.9.2"
-getrandom = "=0.4.3"
+getrandom = "=0.4.4"
 base64 = "=0.23.1"
 
 # ES: Solo para los tests: carpetas temporales que se borran solas.
