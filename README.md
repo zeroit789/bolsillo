@@ -143,21 +143,21 @@ Versiones exactas de `pnpm-lock.yaml` y `src-tauri/Cargo.lock`:
 
 | Pieza                         | Paquete                                                      | Versión                    |
 | ----------------------------- | ------------------------------------------------------------ | -------------------------- |
-| Núcleo de escritorio          | `tauri` (Rust) · `@tauri-apps/cli`                           | 2.12.7 · 2.12.6            |
-| API de Tauri para el frontend | `@tauri-apps/api`                                            | 2.12.5                     |
-| Plugins de Tauri              | `plugin-dialog` · `plugin-notification` · `plugin-opener`    | 2.8.4 · 2.8.1 · 2.7.3      |
-| Interfaz                      | `vue`                                                        | 3.5.45                     |
-| Estado                        | `pinia` · `@vue/devtools-api`                                | 4.1.0 · 8.2.1              |
+| Núcleo de escritorio          | `tauri` (Rust) · `@tauri-apps/cli`                           | 2.13.1 · 2.13.1            |
+| API de Tauri para el frontend | `@tauri-apps/api`                                            | 2.13.0                     |
+| Plugins de Tauri              | `plugin-dialog` · `plugin-notification` · `plugin-opener`    | 2.9.0 · 2.8.1 · 2.7.3      |
+| Interfaz                      | `vue`                                                        | 3.5.48                     |
+| Estado                        | `pinia` · `@vue/devtools-api`                                | 4.1.1 · 8.2.1              |
 | Estilos                       | `tailwindcss` · `@tailwindcss/vite`                          | 4.3.5 · 4.3.5              |
-| Fuentes                       | `@fontsource-variable/syne` · `@fontsource-variable/dm-sans` | 5.3.0 · 5.3.0              |
-| Build                         | `vite` · `@vitejs/plugin-vue`                                | 8.3.8 · 6.0.11             |
-| Tipos                         | `typescript` · `vue-tsc`                                     | 5.6.3 · 2.2.12             |
-| Lint y formato                | `eslint` · `eslint-plugin-vue` · `prettier`                  | 10.15.0 · 10.12.1 · 3.10.1 |
-| Tests                         | `vitest` · `happy-dom`                                       | 5.1.1 · 21.0.4             |
+| Fuentes                       | `@fontsource-variable/syne` · `@fontsource-variable/dm-sans` | 5.3.1 · 5.3.1              |
+| Build                         | `vite` · `@vitejs/plugin-vue`                                | 8.4.4 · 6.1.2              |
+| Tipos                         | `typescript` · `vue-tsc`                                     | 5.9.3 · 3.4.3              |
+| Lint y formato                | `eslint` · `eslint-plugin-vue` · `prettier`                  | 10.17.0 · 10.13.0 · 3.10.3 |
+| Tests                         | `vitest` · `happy-dom`                                       | 5.1.2 · 21.0.4             |
 | Exportación                   | `exceljs` · `jspdf` · `jspdf-autotable`                      | 4.4.0 · 4.2.1 · 5.0.9      |
-| Serialización (Rust)          | `serde` · `serde_json`                                       | 1.0.229 · 1.0.154          |
+| Serialización (Rust)          | `serde` · `serde_json`                                       | 1.0.230 · 1.0.157          |
 
-Los crates de los plugins (`tauri-plugin-dialog`, `-notification`, `-opener`) llevan las mismas versiones que sus paquetes npm. El crate `tauri` y el paquete `@tauri-apps/api` comparten la versión menor (2.12), que es lo que pide la [guía de Tauri](https://v2.tauri.app/develop/updating-dependencies/); de `@tauri-apps/api` no hay 2.12.6 ni 2.12.7 (npm, 23-11-2026).
+Los crates de los plugins (`tauri-plugin-dialog`, `-notification`, `-opener`) llevan las mismas versiones que sus paquetes npm. El crate `tauri` y el paquete `@tauri-apps/api` comparten la versión menor (2.13), que es lo que pide la [guía de Tauri](https://v2.tauri.app/develop/updating-dependencies/).
 
 ### Requisitos
 
@@ -368,21 +368,21 @@ Exact versions from `pnpm-lock.yaml` and `src-tauri/Cargo.lock`:
 
 | Part                       | Package                                                      | Version                    |
 | -------------------------- | ------------------------------------------------------------ | -------------------------- |
-| Desktop core               | `tauri` (Rust) · `@tauri-apps/cli`                           | 2.12.7 · 2.12.6            |
-| Tauri API for the frontend | `@tauri-apps/api`                                            | 2.12.5                     |
-| Tauri plugins              | `plugin-dialog` · `plugin-notification` · `plugin-opener`    | 2.8.4 · 2.8.1 · 2.7.3      |
-| UI                         | `vue`                                                        | 3.5.45                     |
-| State                      | `pinia` · `@vue/devtools-api`                                | 4.1.0 · 8.2.1              |
+| Desktop core               | `tauri` (Rust) · `@tauri-apps/cli`                           | 2.13.1 · 2.13.1            |
+| Tauri API for the frontend | `@tauri-apps/api`                                            | 2.13.0                     |
+| Tauri plugins              | `plugin-dialog` · `plugin-notification` · `plugin-opener`    | 2.9.0 · 2.8.1 · 2.7.3      |
+| UI                         | `vue`                                                        | 3.5.48                     |
+| State                      | `pinia` · `@vue/devtools-api`                                | 4.1.1 · 8.2.1              |
 | Styling                    | `tailwindcss` · `@tailwindcss/vite`                          | 4.3.5 · 4.3.5              |
-| Fonts                      | `@fontsource-variable/syne` · `@fontsource-variable/dm-sans` | 5.3.0 · 5.3.0              |
-| Build                      | `vite` · `@vitejs/plugin-vue`                                | 8.3.8 · 6.0.11             |
-| Types                      | `typescript` · `vue-tsc`                                     | 5.6.3 · 2.2.12             |
-| Linting and formatting     | `eslint` · `eslint-plugin-vue` · `prettier`                  | 10.15.0 · 10.12.1 · 3.10.1 |
-| Tests                      | `vitest` · `happy-dom`                                       | 5.1.1 · 21.0.4             |
+| Fonts                      | `@fontsource-variable/syne` · `@fontsource-variable/dm-sans` | 5.3.1 · 5.3.1              |
+| Build                      | `vite` · `@vitejs/plugin-vue`                                | 8.4.4 · 6.1.2              |
+| Types                      | `typescript` · `vue-tsc`                                     | 5.9.3 · 3.4.3              |
+| Linting and formatting     | `eslint` · `eslint-plugin-vue` · `prettier`                  | 10.17.0 · 10.13.0 · 3.10.3 |
+| Tests                      | `vitest` · `happy-dom`                                       | 5.1.2 · 21.0.4             |
 | Export                     | `exceljs` · `jspdf` · `jspdf-autotable`                      | 4.4.0 · 4.2.1 · 5.0.9      |
-| Serialization (Rust)       | `serde` · `serde_json`                                       | 1.0.229 · 1.0.154          |
+| Serialization (Rust)       | `serde` · `serde_json`                                       | 1.0.230 · 1.0.157          |
 
-The plugin crates (`tauri-plugin-dialog`, `-notification`, `-opener`) use the same versions as their npm packages. The `tauri` crate and the `@tauri-apps/api` package share the minor version (2.12), which is what the [Tauri guide](https://v2.tauri.app/develop/updating-dependencies/) asks for; there is no 2.12.6 or 2.12.7 of `@tauri-apps/api` (npm, 2026-11-23).
+The plugin crates (`tauri-plugin-dialog`, `-notification`, `-opener`) use the same versions as their npm packages. The `tauri` crate and the `@tauri-apps/api` package share the minor version (2.13), which is what the [Tauri guide](https://v2.tauri.app/develop/updating-dependencies/) asks for.
 
 ### Requirements
 

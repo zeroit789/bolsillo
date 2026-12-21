@@ -18,6 +18,10 @@ allowBuilds:
 #        uuid 8 dentro. El override arregla la auditoría y el uso con Node (tests), pero
 #        no el código que va en la app. Riesgo real nulo: exceljs solo llama a v4() sin
 #        buffer, y el aviso (GHSA-w5hq-g745-h8pq) solo afecta a v3/v5/v6 con buffer.
+#      - unzipper: exceljs 4.4.0 pide ^0.10.11, que permite escribir fuera de la carpeta
+#        al extraer un ZIP (GHSA-2756-j7rr-9464); arreglado en la 0.12.5. exceljs solo lo
+#        usa al leer un .xlsx por partes en Node, no al importar en la app, que lleva
+#        `dist/exceljs.min.js`. Quitarlo cuando exceljs lo suba.
 # EN: overrides: force versions of indirect dependencies with security advisories.
 #      - uuid: exceljs 4.4.0 (no newer release) pins uuid ^8.3.0, which has an
 #        advisory; force 11.x (11.1.1 has the fix and keeps the CommonJS build that
@@ -27,5 +31,10 @@ allowBuilds:
 #        uuid 8 inside. The override fixes the audit and Node usage (tests), but not the
 #        code that ends up in the app. Real risk is nil: exceljs only calls v4() without
 #        a buffer, and the advisory (GHSA-w5hq-g745-h8pq) only affects v3/v5/v6 with a buffer.
+#      - unzipper: exceljs 4.4.0 asks for ^0.10.11, which allows writing outside the folder
+#        when extracting a ZIP (GHSA-2756-j7rr-9464); fixed in 0.12.5. exceljs only uses it
+#        to stream-read an .xlsx in Node, not for imports in the app, which ships
+#        `dist/exceljs.min.js`. Remove it once exceljs bumps it.
 overrides:
+  unzipper: ^0.12.5
   uuid: ^11.1.1
